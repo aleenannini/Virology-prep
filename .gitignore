@@ -1,0 +1,7 @@
+# WHITELIST: this public repo holds only the README and the finished unit PDFs.
+# Everything else (planning, sources, build scripts, textbook, slides, notes) stays private.
+*
+!.gitignore
+!README.md
+!pdf/
+!pdf/VR-*.pdf
