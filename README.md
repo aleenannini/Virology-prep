@@ -1,8 +1,8 @@
-# Virology — oral exam prep (Medicine and Surgery, University of Cagliari)
+# Virology — exam prep (Medicine and Surgery, University of Cagliari)
 
 Study material for the Virology oral (Microbiology & Infectious Disease block), written unit by unit
-along the course syllabus. Shared among friends; not official course material and not checked by the
-lecturer. Use it alongside the textbook, not instead of it.
+along the course syllabus. 
+New units are added to `pdf/` as they are finished. Spotted an error? Open an issue.
 
 ## What's here
 | Folder | Contents |
@@ -23,5 +23,3 @@ which is the reference text; page pointers refer to its printed pages. **No text
 lecture slides or other people's notes are included in this repository**: get the book and the
 slides through the official channels.
 
-## Status
-New units are added to `pdf/` as they are finished. Spotted an error? Open an issue.
